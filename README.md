@@ -24,17 +24,18 @@ This repository keeps the public facts about ItGrows in a machine-readable form:
 
 Who it is for: businesses whose customers ask AI assistants who to choose, such as local services, professional firms, clinics, B2B companies and apps.
 
-## Plans and prices
+## Prices
 
-Prices in US dollars, as published on https://www.itgrows.ai/pricing (checked 17 December 2026). The machine-readable version is [data/services.json](data/services.json).
+Prices in US dollars, the same for everyone, as published on https://www.itgrows.ai/pricing (checked 21 December 2026). The machine-readable version is [data/services.json](data/services.json).
 
-| Plan | Price | What is included |
+| Step | Price | What is included |
 |---|---|---|
-| Detailed report | Included with a free account, one site per account | 20 buyer questions × ChatGPT, Claude, Gemini and Perplexity: every answer, who is named instead, which sites are cited, and the plan for the site |
-| Business | $499 a month plus a one-time $499 setup, month to month; or $1,497 for 3 months with the setup included; or $4,788 for a year ($399 a month, 20% off) | Done for you for one business location: answer articles on your site, profiles on the sites AI assistants quote, all four assistants checked every 2 weeks (20 questions × 4 assistants × 3 asks) |
-| Pro | $1,000 a month plus a one-time $1,000 setup; or $3,000 for 3 months with the setup included | Everything in Business for up to 3 locations or practice areas, measurement every week, business data kept accurate in Google, Bing and Apple, services and prices machine-readable on your site, a booking or quote page assistants can read, a call with the founder every 3 months |
+| Detailed report | Included with an account, one site per account | 20 buyer questions × ChatGPT, Claude, Gemini and Perplexity: every answer, who is named instead and which sites are cited |
+| 1. AI Visibility Audit | $750, paid once | 240 answers (20 questions × 4 assistants × 3 asks), who is named instead and why, a 90-day plan and a 30-minute review; credited to the sprint if the sprint is paid within 30 days |
+| 2. 90-Day Sprint | $2,950: $1,475 at the start and $1,475 on day 45 | Setup and fixes on the client's site, up to 12 articles a month on its domain, profiles on the sites AI assistants quote, measurements on day 0, 45 and 90, and a report |
+| 3. Support | $1,000 a month, 3 months minimum | Ongoing work after the sprint |
 
-Growth guarantee: in 90 days AI assistants will name the client more often than on launch day, or ItGrows keeps working at no extra cost until they do. Conditions: https://www.itgrows.ai/terms#growth-guarantee
+Guarantees of the sprint. Work and deadlines: every task and its date are in the contract, and a missed date makes that month not charged. Result: if on day 90 AI assistants don't name the client more often than on day 0, the next 90 days of work are on ItGrows. Conditions: https://www.itgrows.ai/terms#growth-guarantee
 
 ## How the results are measured
 

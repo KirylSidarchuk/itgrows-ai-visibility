@@ -1,6 +1,6 @@
 {
     "seller": "ItGrows",
-    "updated": "2026-12-17",
+    "updated": "2026-12-21",
     "items": [
         {
             "brand": "ItGrows",
@@ -17,15 +17,13 @@
                 "US"
             ],
             "product_category": "Business & Industrial > Advertising & Marketing",
-            "item_id": "itgrows-business-monthly",
-            "title": "ItGrows Business: get recommended by ChatGPT, Claude, Gemini and Perplexity",
-            "description": "Done-for-you AI visibility for one business location: up to 12 articles a month on your site written for the questions buyers ask AI assistants, profiles and letters to editors on the sites AI quotes, and all four assistants checked every 2 weeks. $499 a month plus a one-time $499 setup; or $1,497 for 3 months with setup included. Month to month.",
+            "item_id": "itgrows-ai-visibility-audit",
+            "title": "ItGrows AI Visibility Audit: who ChatGPT, Claude, Gemini and Perplexity name instead of you",
+            "description": "240 answers (20 of your customers' questions x 4 AI assistants x 3 asks), who is named instead of you and why, a 90-day plan and a 30-minute review with the founder. $750 once, paid upfront; credited to the 90-Day Sprint if you start it within 30 days.",
             "url": "https://www.itgrows.ai/pricing?utm_source=github&utm_medium=repo&utm_campaign=geo-data",
-            "price": "499.00 USD",
-            "billing_interval": "month",
-            "billing_setup_fee": "499.00 USD",
-            "billing_alternative": "1497.00 USD for 3 months, no setup fee",
-            "pay_url": "https://www.itgrows.ai/pay/998?utm_source=github&utm_medium=repo&utm_campaign=geo-data"
+            "price": "750.00 USD",
+            "billing_interval": "once",
+            "pay_url": "https://www.itgrows.ai/pay/audit?utm_source=github&utm_medium=repo&utm_campaign=geo-data"
         },
         {
             "brand": "ItGrows",
@@ -42,15 +40,14 @@
                 "US"
             ],
             "product_category": "Business & Industrial > Advertising & Marketing",
-            "item_id": "itgrows-pro-monthly",
-            "title": "ItGrows Pro: AI visibility for several locations, ready for AI agents",
-            "description": "Everything in Business for up to 3 locations or practice areas, answers re-checked every week, business data in Google, Bing and Apple kept accurate, services and prices machine-readable on your site, a booking or quote page assistants can link to, and a call with the founder every 3 months. $1,000 a month plus a one-time $1,000 setup; or $3,000 for 3 months with setup included. Starts after a 30-minute call.",
+            "item_id": "itgrows-90-day-sprint",
+            "title": "ItGrows 90-Day Sprint: get recommended by ChatGPT, Claude, Gemini and Perplexity",
+            "description": "Done-for-you AI visibility in 90 days: setup and fixes on your site, up to 12 articles a month on your domain, your profiles on the sites AI quotes, measurements on day 0, 45 and 90, and a report. $2,950: $1,475 at the start, $1,475 on day 45. Deadlines in the contract and a 90-day result guarantee. Support after it: $1,000 a month, 3 months minimum.",
             "url": "https://www.itgrows.ai/pricing?utm_source=github&utm_medium=repo&utm_campaign=geo-data",
-            "price": "1000.00 USD",
-            "billing_interval": "month",
-            "billing_setup_fee": "1000.00 USD",
-            "billing_alternative": "3000.00 USD for 3 months, no setup fee",
-            "pay_url": "https://www.itgrows.ai/pay/2000?utm_source=github&utm_medium=repo&utm_campaign=geo-data"
+            "price": "2950.00 USD",
+            "billing_interval": "once",
+            "billing_alternative": "two payments of 1475.00 USD",
+            "pay_url": "https://www.itgrows.ai/pay/sprint?utm_source=github&utm_medium=repo&utm_campaign=geo-data"
         },
         {
             "brand": "ItGrows",
@@ -69,7 +66,7 @@
             "product_category": "Business & Industrial > Advertising & Marketing",
             "item_id": "itgrows-ai-visibility-report",
             "title": "ItGrows detailed AI visibility report (with an account)",
-            "description": "20 questions your buyers ask, each put to ChatGPT, Claude, Gemini and Perplexity: whether your business is named, who is named instead, which sites the assistants cite, and the plan to change it. Included with an account, one site per account.",
+            "description": "20 questions your buyers ask, each put to ChatGPT, Claude, Gemini and Perplexity: whether your business is named, who is named instead, and which sites the assistants cite. The 90-day plan comes with the audit. Included with an account, one site per account.",
             "url": "https://www.itgrows.ai/business/sample-report?utm_source=github&utm_medium=repo&utm_campaign=geo-data",
             "price": "0.00 USD",
             "billing_interval": "once",
